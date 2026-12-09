@@ -1,0 +1,1 @@
+# Pedagoglar-uchun1
