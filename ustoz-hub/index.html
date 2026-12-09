@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="USTOZ HUB — pedagoglar uchun metodik materiallar, dars ishlanmalari, testlar va taqdimotlar platformasi.">
+  <title>USTOZ HUB — Pedagoglar platformasi</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo"><span>U</span> USTOZ HUB</a>
+  <nav>
+    <a href="#home">Bosh sahifa</a>
+    <a href="#materials">Materiallar</a>
+    <a href="#categories">Fanlar</a>
+    <a href="#about">Biz haqimizda</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn"><i class="fa fa-bars"></i></button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="eyebrow"><i class="fa fa-graduation-cap"></i> PEDAGOGLAR UCHUN RAQAMLI PLATFORMА</span>
+    <h1>Ta'limdagi yangi<br><span>imkoniyatlar</span> sizdan boshlanadi.</h1>
+    <p>Eng yaxshi metodik materiallar, dars ishlanmalari, testlar va zamonaviy pedagogik resurslar — barchasi bir joyda.</p>
+    <div class="hero-actions">
+      <a href="#materials" class="btn primary">Materiallarni ko'rish <i class="fa fa-arrow-right"></i></a>
+      <a href="#categories" class="btn secondary">Fanlarni tanlash</a>
+    </div>
+    <div class="hero-trust">
+      <div class="avatar-stack">
+        <span>👩‍🏫</span><span>👨‍🏫</span><span>👩🏻‍🏫</span>
+      </div>
+      <p><b>Bilim ulashing.</b><br>Kelajakni birga yarating.</p>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="visual-card main-visual">
+      <div class="visual-top"><i class="fa fa-book-open"></i><span>USTOZ HUB</span></div>
+      <div class="visual-illustration">📚</div>
+      <h3>Bilim — eng katta boylik</h3>
+      <p>O'rganing · Yarat­ing · Ulashing</p>
+      <div class="progress"><span></span></div>
+      <small>Ta'lim resurslari markazi</small>
+    </div>
+    <div class="floating-card float-one"><i class="fa fa-file-pdf"></i> Metodik qo'llanmalar</div>
+    <div class="floating-card float-two"><i class="fa fa-lightbulb"></i> Yangi g'oyalar</div>
+  </div>
+</section>
+
+<section class="stats">
+  <div><i class="fa fa-book"></i><h2 id="totalMaterials">0</h2><p>Metodik materiallar</p></div>
+  <div><i class="fa fa-layer-group"></i><h2>8+</h2><p>Fan yo'nalishlari</p></div>
+  <div><i class="fa fa-download"></i><h2>100%</h2><p>Bepul resurslar</p></div>
+  <div><i class="fa fa-users"></i><h2>24/7</h2><p>Ochiq platforma</p></div>
+</section>
+
+<section class="section" id="categories">
+  <div class="section-heading">
+    <div><span class="eyebrow">YO'NALISHLAR</span><h2>Fanlar bo'yicha materiallar</h2></div>
+    <p>O'zingizga kerakli yo'nalishni tanlang.</p>
+  </div>
+  <div class="category-grid" id="categoryGrid">
+    <button class="category-card" data-category="Matematika"><i class="fa fa-calculator"></i><b>Matematika</b><small>Hisob-kitob va mantiq</small></button>
+    <button class="category-card" data-category="Ona tili"><i class="fa fa-language"></i><b>Ona tili</b><small>Til va adabiyot</small></button>
+    <button class="category-card" data-category="Informatika"><i class="fa fa-laptop-code"></i><b>Informatika</b><small>Raqamli texnologiyalar</small></button>
+    <button class="category-card" data-category="Tarix"><i class="fa fa-landmark"></i><b>Tarix</b><small>Tarixiy bilimlar</small></button>
+    <button class="category-card" data-category="Biologiya"><i class="fa fa-leaf"></i><b>Biologiya</b><small>Tabiat va hayot</small></button>
+    <button class="category-card" data-category="Fizika"><i class="fa fa-atom"></i><b>Fizika</b><small>Fan va kashfiyot</small></button>
+    <button class="category-card" data-category="Kimyo"><i class="fa fa-flask"></i><b>Kimyo</b><small>Moddalar olami</small></button>
+    <button class="category-card" data-category="Boshlang'ich ta'lim"><i class="fa fa-child"></i><b>Boshlang'ich ta'lim</b><small>Ilk bilimlar</small></button>
+  </div>
+</section>
+
+<section class="materials-section" id="materials">
+  <div class="section-heading">
+    <div><span class="eyebrow">ELEKTRON KUTUBXONA</span><h2>Metodik materiallar</h2></div>
+    <p>Kerakli resursni toping va yuklab oling.</p>
+  </div>
+
+  <div class="toolbar">
+    <div class="search-box">
+      <i class="fa fa-search"></i>
+      <input type="search" id="searchInput" placeholder="Material nomini qidiring...">
+    </div>
+    <select id="typeFilter">
+      <option value="all">Barcha turlar</option>
+      <option value="Dars ishlanmasi">Dars ishlanmasi</option>
+      <option value="Taqdimot">Taqdimot</option>
+      <option value="Test">Test</option>
+      <option value="Metodik qo'llanma">Metodik qo'llanma</option>
+    </select>
+    <button class="favorite-filter" id="favoriteFilter"><i class="fa fa-heart"></i> Sevimlilar</button>
+  </div>
+
+  <div class="filter-tags" id="filterTags">
+    <button class="tag active" data-category="all">Barchasi</button>
+    <button class="tag" data-category="Matematika">Matematika</button>
+    <button class="tag" data-category="Ona tili">Ona tili</button>
+    <button class="tag" data-category="Informatika">Informatika</button>
+    <button class="tag" data-category="Tarix">Tarix</button>
+    <button class="tag" data-category="Biologiya">Biologiya</button>
+    <button class="tag" data-category="Fizika">Fizika</button>
+    <button class="tag" data-category="Kimyo">Kimyo</button>
+    <button class="tag" data-category="Boshlang'ich ta'lim">Boshlang'ich</button>
+  </div>
+
+  <div class="materials-grid" id="materialsGrid"></div>
+  <div class="empty-state" id="emptyState" hidden>
+    <i class="fa fa-folder-open"></i>
+    <h3>Material topilmadi</h3>
+    <p>Boshqa so'z bilan qidirib ko'ring.</p>
+  </div>
+</section>
+
+<section class="cta" id="about">
+  <div>
+    <span class="eyebrow">BIZNING MAQSADIMIZ</span>
+    <h2>Har bir pedagog uchun<br>yangi imkoniyat!</h2>
+    <p>Sifatli ta'lim, zamonaviy metodika va bilim almashish uchun yagona makon.</p>
+  </div>
+  <div class="cta-icon"><i class="fa fa-graduation-cap"></i></div>
+</section>
+</main>
+
+<footer>
+  <a href="#" class="logo"><span>U</span> USTOZ HUB</a>
+  <p>© <span id="year"></span> USTOZ HUB. Barcha huquqlar himoyalangan.</p>
+  <a href="#home" class="back-top"><i class="fa fa-arrow-up"></i></a>
+</footer>
+
+<div class="modal" id="materialModal">
+  <div class="modal-content">
+    <button class="modal-close" id="modalClose"><i class="fa fa-xmark"></i></button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
